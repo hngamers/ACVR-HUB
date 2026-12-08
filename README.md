@@ -1,12 +1,14 @@
+[![Welcome to the Animus with Altaïr and Ezio in the Crusades and Renaissance tiles](assets/hub-welcome.png)](https://hngamers.github.io/ACVR-HUB/)
+
 # Assassin’s Creed VR Port Hub
 
-[Download the Windows hub ZIP](https://github.com/hngamers/ACVR-HUB/releases/download/v1.0/Assassins-Creed-VR-Port-Hub-Windows.zip) · [Release notes](https://github.com/hngamers/ACVR-HUB/releases/tag/v1.0)
+[Download the Windows hub ZIP](https://github.com/hngamers/ACVR-HUB/releases/download/v1.1/Assassins-Creed-VR-Port-Hub-Windows.zip) · [Release notes](https://github.com/hngamers/ACVR-HUB/releases/tag/v1.1)
 
-![Assassin’s Creed VR Port Hub with Ezio selected and the AC2 VR download and installation buttons visible](assets/hub-preview.png)
-
-[Open the web hub](https://hngamers.github.io/ACVR-HUB/) · [Download the hub source](https://github.com/hngamers/ACVR-HUB/archive/refs/tags/v1.0.zip)
+[Open the web hub](https://hngamers.github.io/ACVR-HUB/) · [Download the hub source](https://github.com/hngamers/ACVR-HUB/archive/refs/tags/v1.1.zip)
 
 Hover over or focus a memory to read its story. Switch the crest for the Templar account.
+
+[Watch Ezio’s full VR body clip](https://hngamers.github.io/AC2-VR-MOD/assets/full-body.mp4) · [See all four AC2 recordings](https://hngamers.github.io/AC2-VR-MOD/#memories)
 
 1. Extract the Windows ZIP and open **Assassin's Creed VR Port Hub**.
 2. Double-click **RUN.bat**. The archive opens in Edge, Chrome or your default browser.
