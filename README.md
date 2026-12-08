@@ -1,1 +1,22 @@
-# ACVR-HUB
+# Assassin’s Creed VR Port Hub
+
+[Download the Windows hub ZIP](https://github.com/hngamers/ACVR-HUB/releases/download/v1.0/Assassins-Creed-VR-Port-Hub-Windows.zip) · [Release notes](https://github.com/hngamers/ACVR-HUB/releases/tag/v1.0)
+
+![Assassin’s Creed VR Port Hub with Ezio selected and the AC2 VR download and installation buttons visible](assets/hub-preview.png)
+
+[Open the web hub](https://hngamers.github.io/ACVR-HUB/) · [Download the hub source](https://github.com/hngamers/ACVR-HUB/archive/refs/tags/v1.0.zip)
+
+Hover over or focus a memory to read its story. Switch the crest for the Templar account.
+
+1. Extract the Windows ZIP and open **Assassin's Creed VR Port Hub**.
+2. Double-click **RUN.bat**. The archive opens in Edge, Chrome or your default browser.
+3. Enter the archive and select Altaïr or Ezio. Choose the download or installation link for your game.
+
+| Memory | Project | Download |
+| --- | --- | --- |
+| Altaïr · 1191 | [Assassin’s Creed VR](https://hngamers.github.io/AC1-VR-MOD/) | [AC1 VR v1.4 ZIP](https://github.com/hngamers/AC1-VR-MOD/releases/download/v1.4/AC1-VR-V1.4.zip) |
+| Ezio · 1476 | [Assassin’s Creed II VR and installation](https://hngamers.github.io/AC2-VR-MOD/#release) | [AC2 VR V.1 ZIP](https://github.com/hngamers/AC2-VR-MOD/releases/download/v1/AC2.VR.V.1.zip) |
+
+The hub is an unofficial fan project. Each port requires your own compatible PC copy of the game. The games and mods are separate downloads. The launcher extracts the bundled page into your local app data. The page also opens directly from **index.html**. To rebuild on Windows, run **build.ps1** in PowerShell with the .NET Framework compiler installed.
+
+H_ngamers
