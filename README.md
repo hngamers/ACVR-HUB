@@ -2,9 +2,11 @@
 
 # Assassin’s Creed VR Port Hub
 
-[Download the Windows hub ZIP](https://github.com/hngamers/ACVR-HUB/releases/download/v1.1/Assassins-Creed-VR-Port-Hub-Windows.zip) · [Release notes](https://github.com/hngamers/ACVR-HUB/releases/tag/v1.1)
+[Download the Windows hub ZIP](https://github.com/hngamers/ACVR-HUB/releases/download/v1.2/Assassins-Creed-VR-Port-Hub-Windows.zip) · [Release notes](https://github.com/hngamers/ACVR-HUB/releases/tag/v1.2)
 
-[Open the web hub](https://hngamers.github.io/ACVR-HUB/) · [Download the hub source](https://github.com/hngamers/ACVR-HUB/archive/refs/tags/v1.1.zip)
+[Open the web hub](https://hngamers.github.io/ACVR-HUB/) · [Download the hub source](https://github.com/hngamers/ACVR-HUB/archive/refs/tags/v1.2.zip)
+
+Choose **Renaissance → Download AC2 VR V.2** for the young Ezio body and hand update with physical melee combat.
 
 Hover over or focus a memory to read its story. Switch the crest for the Templar account.
 
@@ -17,7 +19,7 @@ Hover over or focus a memory to read its story. Switch the crest for the Templar
 | Memory | Project | Download |
 | --- | --- | --- |
 | Altaïr · 1191 | [Assassin’s Creed VR](https://hngamers.github.io/AC1-VR-MOD/) | [AC1 VR v1.4 ZIP](https://github.com/hngamers/AC1-VR-MOD/releases/download/v1.4/AC1-VR-V1.4.zip) |
-| Ezio · 1476 | [Assassin’s Creed II VR and installation](https://hngamers.github.io/AC2-VR-MOD/#release) | [AC2 VR V.1 ZIP](https://github.com/hngamers/AC2-VR-MOD/releases/download/v1/AC2.VR.V.1.zip) |
+| Ezio · 1476 | [Assassin’s Creed II VR and installation](https://hngamers.github.io/AC2-VR-MOD/#release) | [AC2 VR V.2 ZIP](https://github.com/hngamers/AC2-VR-MOD/releases/download/v2/AC2.VR.V.2.zip) |
 
 The hub is an unofficial fan project. Each port requires your own compatible PC copy of the game. The games and mods are separate downloads. The launcher extracts the bundled page into your local app data. The page also opens directly from **index.html**. To rebuild on Windows, run **build.ps1** in PowerShell with the .NET Framework compiler installed.
 
